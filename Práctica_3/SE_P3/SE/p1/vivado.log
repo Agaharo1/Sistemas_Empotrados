@@ -1,0 +1,303 @@
+#-----------------------------------------------------------
+# Vivado v2023.1 (64-bit)
+# SW Build 3865809 on Sun May  7 15:05:29 MDT 2023
+# IP Build 3864474 on Sun May  7 20:36:21 MDT 2023
+# SharedData Build 3865790 on Sun May 07 13:33:03 MDT 2023
+# Start of session at: Tue Nov  4 14:34:32 2025
+# Process ID: 1540
+# Current directory: C:/Users/usuario_local/Documents/SE_P3/SE/p1
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent2020 C:\Users\usuario_local\Documents\SE_P3\SE\p1\p1.xpr
+# Log file: C:/Users/usuario_local/Documents/SE_P3/SE/p1/vivado.log
+# Journal file: C:/Users/usuario_local/Documents/SE_P3/SE/p1\vivado.jou
+# Running On: PORTATIL, OS: Windows, CPU Frequency: 2803 MHz, CPU Physical cores: 4, Host memory: 16844 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.xpr
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es:part0:1.0 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_a/1.0/board.xml as part xcve2802-vsvh1760-2lp-e-s-es1 specified in board_part file is either invalid or not available
+INFO: [Project 1-313] Project file moved from 'C:/Users/usuario_local/Documents/SE/p1' since last save.
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es:part0:1.1 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_a/1.1/board.xml as part xcve2802-vsvh1760-2lp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es_revb:part0:1.0 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_b/1.0/board.xml as part xcve2802-vsvh1760-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es_revb:part0:1.1 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_b/1.1/board.xml as part xcve2802-vsvh1760-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158_es:part0:1.0 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/es/1.0/board.xml as part xcvh1582-vsva3697-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158_es:part0:1.1 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/es/1.1/board.xml as part xcvh1582-vsva3697-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120_es:part0:1.2 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120/es/1.2/board.xml as part xcvp1202-vsva2785-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120_es:part0:1.3 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120/es/1.3/board.xml as part xcvp1202-vsva2785-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120_es_revb:part0:1.0 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120_revb/es/1.0/board.xml as part xcvp1202-vsva2785-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120_es_revb:part0:1.1 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120_revb/es/1.1/board.xml as part xcvp1202-vsva2785-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk180_es:part0:1.0 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk180/es/1.0/board.xml as part xcvp1802-lsvc4072-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk180_es:part0:1.1 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk180/es/1.1/board.xml as part xcvp1802-lsvc4072-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld:part0:2.0 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208ld/production/2.0/board.xml as part xczu58dr-fsvg1517-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/production/2.0/board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670:part0:2.0 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670/2.0/board.xml as part xczu67dr-fsve1156-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670ld:part0:1.0 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670ld/1.0/board.xml as part xczu57dr-fsve1156-2-i specified in board_part file is either invalid or not available
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/software/electronica/xilinx/Vivado/2023.1/data/ip'.
+open_project: Time (s): cpu = 00:01:29 ; elapsed = 00:00:48 . Memory (MB): peak = 3027.113 ; gain = 528.090
+open_bd_design {C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.srcs/sources_1/bd/design_1/design_1.bd}
+Reading block design file <C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.srcs/sources_1/bd/design_1/design_1.bd>...
+Adding component instance block -- xilinx.com:ip:microblaze:11.0 - microblaze_0
+Adding component instance block -- xilinx.com:ip:lmb_v10:3.0 - dlmb_v10
+Adding component instance block -- xilinx.com:ip:lmb_v10:3.0 - ilmb_v10
+Adding component instance block -- xilinx.com:ip:lmb_bram_if_cntlr:4.0 - dlmb_bram_if_cntlr
+Adding component instance block -- xilinx.com:ip:lmb_bram_if_cntlr:4.0 - ilmb_bram_if_cntlr
+Adding component instance block -- xilinx.com:ip:blk_mem_gen:8.4 - lmb_bram
+Adding component instance block -- xilinx.com:ip:mdm:3.2 - mdm_1
+Adding component instance block -- xilinx.com:ip:clk_wiz:6.0 - clk_wiz_1
+Adding component instance block -- xilinx.com:ip:proc_sys_reset:5.0 - rst_clk_wiz_1_100M
+Adding component instance block -- xilinx.com:ip:axi_uartlite:2.0 - axi_uartlite_0
+Adding component instance block -- xilinx.com:ip:axi_gpio:2.0 - axi_gpio_0
+Adding component instance block -- xilinx.com:ip:axi_interconnect:2.1 - microblaze_0_axi_periph
+Adding component instance block -- xilinx.com:ip:axi_crossbar:2.1 - xbar
+Successfully read diagram <design_1> from block design file <C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.srcs/sources_1/bd/design_1/design_1.bd>
+open_bd_design: Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 3462.500 ; gain = 12.504
+update_compile_order -fileset sources_1
+delete_bd_objs [get_bd_intf_nets microblaze_0_axi_periph_M00_AXI] [get_bd_intf_nets axi_gpio_0_GPIO] [get_bd_intf_nets axi_gpio_0_GPIO2] [get_bd_cells axi_gpio_0]
+delete_bd_objs [get_bd_intf_ports led_16bits]
+delete_bd_objs [get_bd_intf_ports dip_switches_16bits]
+create_peripheral xilinx.com user teclado 1.0 -dir C:/Users/usuario_local/Documents/SE_P3/SE/p1/../ip_repo
+add_peripheral_interface S00_AXI -interface_mode slave -axi_type lite [ipx::find_open_core xilinx.com:user:teclado:1.0]
+generate_peripheral -driver -bfm_example_design -debug_hw_example_design [ipx::find_open_core xilinx.com:user:teclado:1.0]
+write_peripheral [ipx::find_open_core xilinx.com:user:teclado:1.0]
+set_property  ip_repo_paths  C:/Users/usuario_local/Documents/SE_P3/SE/p1/../ip_repo/teclado_1_0 [current_project]
+update_ip_catalog -rebuild
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/usuario_local/Documents/SE_P3/SE/ip_repo/teclado_1_0'.
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:user:teclado:1.0 teclado_0
+endgroup
+apply_bd_automation -rule xilinx.com:bd_rule:axi4 -config { Clk_master {/clk_wiz_1/clk_out1 (100 MHz)} Clk_slave {Auto} Clk_xbar {/clk_wiz_1/clk_out1 (100 MHz)} Master {/microblaze_0 (Periph)} Slave {/teclado_0/S00_AXI} ddr_seg {Auto} intc_ip {/microblaze_0_axi_periph} master_apm {0}}  [get_bd_intf_pins teclado_0/S00_AXI]
+Slave segment '/teclado_0/S00_AXI/S00_AXI_reg' is being assigned into address space '/microblaze_0/Data' at <0x44A0_0000 [ 64K ]>.
+ipx::edit_ip_in_project -upgrade true -name teclado_v1_0_project -directory C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.tmp/teclado_v1_0_project c:/Users/usuario_local/Documents/SE_P3/SE/ip_repo/teclado_1_0/component.xml
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/software/electronica/xilinx/Vivado/2023.1/data/ip'.
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es:part0:1.0 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_a/1.0/board.xml as part xcve2802-vsvh1760-2lp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es:part0:1.1 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_a/1.1/board.xml as part xcve2802-vsvh1760-2lp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es_revb:part0:1.0 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_b/1.0/board.xml as part xcve2802-vsvh1760-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es_revb:part0:1.1 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_b/1.1/board.xml as part xcve2802-vsvh1760-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158_es:part0:1.0 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/es/1.0/board.xml as part xcvh1582-vsva3697-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158_es:part0:1.1 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/es/1.1/board.xml as part xcvh1582-vsva3697-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120_es:part0:1.2 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120/es/1.2/board.xml as part xcvp1202-vsva2785-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120_es:part0:1.3 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120/es/1.3/board.xml as part xcvp1202-vsva2785-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120_es_revb:part0:1.0 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120_revb/es/1.0/board.xml as part xcvp1202-vsva2785-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120_es_revb:part0:1.1 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120_revb/es/1.1/board.xml as part xcvp1202-vsva2785-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk180_es:part0:1.0 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk180/es/1.0/board.xml as part xcvp1802-lsvc4072-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk180_es:part0:1.1 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk180/es/1.1/board.xml as part xcvp1802-lsvc4072-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld:part0:2.0 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208ld/production/2.0/board.xml as part xczu58dr-fsvg1517-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/production/2.0/board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670:part0:2.0 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670/2.0/board.xml as part xczu67dr-fsve1156-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670ld:part0:1.0 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670ld/1.0/board.xml as part xczu57dr-fsve1156-2-i specified in board_part file is either invalid or not available
+create_project: Time (s): cpu = 00:00:15 ; elapsed = 00:00:09 . Memory (MB): peak = 3462.500 ; gain = 0.000
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/usuario_local/Documents/SE_P3/SE/ip_repo/teclado_1_0'.
+INFO: [IP_Flow 19-795] Syncing license key meta-data
+ipx::edit_ip_in_project: Time (s): cpu = 00:00:20 ; elapsed = 00:00:11 . Memory (MB): peak = 3462.500 ; gain = 0.000
+update_compile_order -fileset sources_1
+close [ open C:/Users/usuario_local/Documents/SE_P3/SE/ip_repo/teclado_1_0/teclaDetect.vhd w ]
+add_files C:/Users/usuario_local/Documents/SE_P3/SE/ip_repo/teclado_1_0/teclaDetect.vhd
+update_compile_order -fileset sources_1
+ipx::merge_project_changes files [ipx::current_core]
+ipx::merge_project_changes hdl_parameters [ipx::current_core]
+INFO: [IP_Flow 19-3166] Bus Interface 'S00_AXI': References existing memory map 'S00_AXI'.
+set_property core_revision 2 [ipx::current_core]
+ipx::update_source_project_archive -component [ipx::current_core]
+ipx::create_xgui_files [ipx::current_core]
+ipx::update_checksums [ipx::current_core]
+ipx::check_integrity [ipx::current_core]
+WARNING: [IP_Flow 19-11770] Clock interface 'S00_AXI_CLK' has no FREQ_HZ parameter.
+INFO: [IP_Flow 19-2181] Payment Required is not set for this core.
+INFO: [IP_Flow 19-2187] The Product Guide file is missing.
+INFO: [Ipptcl 7-1486] check_integrity: Integrity check passed.
+ipx::save_core [ipx::current_core]
+ipx::move_temp_component_back -component [ipx::current_core]
+close_project -delete
+update_ip_catalog -rebuild -repo_path c:/Users/usuario_local/Documents/SE_P3/SE/ip_repo/teclado_1_0
+INFO: [IP_Flow 19-725] Reloaded user IP repository 'c:/Users/usuario_local/Documents/SE_P3/SE/ip_repo/teclado_1_0'
+report_ip_status -name ip_status 
+upgrade_ip [get_ips  design_1_teclado_0_0] -log ip_upgrade.log
+Upgrading 'C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.srcs/sources_1/bd/design_1/design_1.bd'
+INFO: [IP_Flow 19-3422] Upgraded design_1_teclado_0_0 (teclado_v1.0 1.0) from revision 1 to revision 2
+WARNING: [IP_Flow 19-4698] Upgrade has added port 'R'
+WARNING: [IP_Flow 19-4698] Upgrade has added port 'S'
+WARNING: [IP_Flow 19-3298] Detected external port differences while upgrading 'design_1_teclado_0_0'. These changes may impact your design.
+CRITICAL WARNING: [Coretcl 2-1279] The upgrade of 'design_1_teclado_0_0' has identified issues that may require user intervention. Please review the upgrade log 'c:/Users/usuario_local/Documents/SE_P3/SE/p1/ip_upgrade.log', and verify that the upgraded IP is correctly configured.
+Wrote  : <C:\Users\usuario_local\Documents\SE_P3\SE\p1\p1.srcs\sources_1\bd\design_1\design_1.bd> 
+Wrote  : <C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.srcs/sources_1/bd/design_1/ui/bd_1f5defd0.ui> 
+INFO: [Coretcl 2-1525] Wrote upgrade log to 'C:/Users/usuario_local/Documents/SE_P3/SE/p1/ip_upgrade.log'.
+export_ip_user_files -of_objects [get_ips design_1_teclado_0_0] -no_script -sync -force -quiet
+generate_target all [get_files  C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.srcs/sources_1/bd/design_1/design_1.bd]
+WARNING: [filemgmt 56-443] The ECC Algorithm string is empty. Setting the Memory Map to default ECC value to ECC_NONE.
+WARNING: [filemgmt 56-443] The ECC Algorithm string is empty. Setting the Memory Map to default ECC value to ECC_NONE.
+INFO: [xilinx.com:ip:clk_wiz:6.0-1] /clk_wiz_1 clk_wiz propagate
+CRITICAL WARNING: [BD 41-759] The input pins (listed below) are either not connected or do not have a source port, and they don't have a tie-off specified. These pins are tied-off to all 0's to avoid error in Implementation flow.
+Please check your design and connect them as needed: 
+/teclado_0/R
+
+Wrote  : <C:\Users\usuario_local\Documents\SE_P3\SE\p1\p1.srcs\sources_1\bd\design_1\design_1.bd> 
+VHDL Output written to : c:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.gen/sources_1/bd/design_1/synth/design_1.vhd
+VHDL Output written to : c:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.gen/sources_1/bd/design_1/sim/design_1.vhd
+VHDL Output written to : c:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.gen/sources_1/bd/design_1/hdl/design_1_wrapper.vhd
+INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_local_memory/dlmb_bram_if_cntlr .
+WARNING: [IP_Flow 19-5160] IP 'design_1_xbar_0' detected simulation language mismatch. Simulation type 'rtl' does not support 'VHDL' outputs (see project's "simulator_language" property), delivering 'Verilog' outputs instead.
+INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_axi_periph/xbar .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block teclado_0 .
+Exporting to file c:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.gen/sources_1/bd/design_1/hw_handoff/design_1.hwh
+Generated Hardware Definition File c:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.gen/sources_1/bd/design_1/synth/design_1.hwdef
+generate_target: Time (s): cpu = 00:00:16 ; elapsed = 00:00:35 . Memory (MB): peak = 4117.602 ; gain = 60.031
+export_ip_user_files -of_objects [get_files C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.srcs/sources_1/bd/design_1/design_1.bd] -no_script -sync -force -quiet
+export_simulation -of_objects [get_files C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.srcs/sources_1/bd/design_1/design_1.bd] -directory C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.ip_user_files/sim_scripts -ip_user_files_dir C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.ip_user_files -ipstatic_source_dir C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.ip_user_files/ipstatic -lib_map_path [list {modelsim=C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.cache/compile_simlib/modelsim} {questa=C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.cache/compile_simlib/questa} {riviera=C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.cache/compile_simlib/riviera} {activehdl=C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+create_peripheral xilinx.com user rgb 1.0 -dir C:/Users/usuario_local/Documents/SE_P3/SE/p1/../ip_repo
+add_peripheral_interface S00_AXI -interface_mode slave -axi_type lite [ipx::find_open_core xilinx.com:user:rgb:1.0]
+generate_peripheral -driver -bfm_example_design -debug_hw_example_design [ipx::find_open_core xilinx.com:user:rgb:1.0]
+write_peripheral [ipx::find_open_core xilinx.com:user:rgb:1.0]
+set_property  ip_repo_paths  {C:/Users/usuario_local/Documents/SE_P3/SE/p1/../ip_repo/rgb_1_0 C:/Users/usuario_local/Documents/SE_P3/SE/ip_repo/teclado_1_0} [current_project]
+update_ip_catalog -rebuild
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/usuario_local/Documents/SE_P3/SE/ip_repo/rgb_1_0'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/usuario_local/Documents/SE_P3/SE/ip_repo/teclado_1_0'.
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:user:rgb:1.0 rgb_0
+endgroup
+apply_bd_automation -rule xilinx.com:bd_rule:axi4 -config { Clk_master {/clk_wiz_1/clk_out1 (100 MHz)} Clk_slave {Auto} Clk_xbar {/clk_wiz_1/clk_out1 (100 MHz)} Master {/microblaze_0 (Periph)} Slave {/rgb_0/S00_AXI} ddr_seg {Auto} intc_ip {/microblaze_0_axi_periph} master_apm {0}}  [get_bd_intf_pins rgb_0/S00_AXI]
+Slave segment '/rgb_0/S00_AXI/S00_AXI_reg' is being assigned into address space '/microblaze_0/Data' at <0x44A1_0000 [ 64K ]>.
+ipx::edit_ip_in_project -upgrade true -name rgb_v1_0_project -directory C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.tmp/rgb_v1_0_project c:/Users/usuario_local/Documents/SE_P3/SE/ip_repo/rgb_1_0/component.xml
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/software/electronica/xilinx/Vivado/2023.1/data/ip'.
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es:part0:1.0 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_a/1.0/board.xml as part xcve2802-vsvh1760-2lp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es:part0:1.1 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_a/1.1/board.xml as part xcve2802-vsvh1760-2lp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es_revb:part0:1.0 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_b/1.0/board.xml as part xcve2802-vsvh1760-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es_revb:part0:1.1 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_b/1.1/board.xml as part xcve2802-vsvh1760-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158_es:part0:1.0 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/es/1.0/board.xml as part xcvh1582-vsva3697-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158_es:part0:1.1 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/es/1.1/board.xml as part xcvh1582-vsva3697-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120_es:part0:1.2 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120/es/1.2/board.xml as part xcvp1202-vsva2785-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120_es:part0:1.3 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120/es/1.3/board.xml as part xcvp1202-vsva2785-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120_es_revb:part0:1.0 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120_revb/es/1.0/board.xml as part xcvp1202-vsva2785-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120_es_revb:part0:1.1 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120_revb/es/1.1/board.xml as part xcvp1202-vsva2785-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk180_es:part0:1.0 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk180/es/1.0/board.xml as part xcvp1802-lsvc4072-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk180_es:part0:1.1 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk180/es/1.1/board.xml as part xcvp1802-lsvc4072-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld:part0:2.0 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208ld/production/2.0/board.xml as part xczu58dr-fsvg1517-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/production/2.0/board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670:part0:2.0 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670/2.0/board.xml as part xczu67dr-fsve1156-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670ld:part0:1.0 available at s:/software/electronica/xilinx/Vivado/2023.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670ld/1.0/board.xml as part xczu57dr-fsve1156-2-i specified in board_part file is either invalid or not available
+create_project: Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 4117.602 ; gain = 0.000
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/usuario_local/Documents/SE_P3/SE/ip_repo/rgb_1_0'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/usuario_local/Documents/SE_P3/SE/ip_repo/teclado_1_0'.
+INFO: [IP_Flow 19-795] Syncing license key meta-data
+ipx::edit_ip_in_project: Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 4117.602 ; gain = 0.000
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+ipx::merge_project_changes files [ipx::current_core]
+ipx::merge_project_changes hdl_parameters [ipx::current_core]
+INFO: [IP_Flow 19-3166] Bus Interface 'S00_AXI': References existing memory map 'S00_AXI'.
+set_property core_revision 2 [ipx::current_core]
+ipx::update_source_project_archive -component [ipx::current_core]
+ipx::create_xgui_files [ipx::current_core]
+ipx::update_checksums [ipx::current_core]
+ipx::check_integrity [ipx::current_core]
+WARNING: [IP_Flow 19-11770] Clock interface 'S00_AXI_CLK' has no FREQ_HZ parameter.
+INFO: [IP_Flow 19-2181] Payment Required is not set for this core.
+INFO: [IP_Flow 19-2187] The Product Guide file is missing.
+INFO: [Ipptcl 7-1486] check_integrity: Integrity check passed.
+ipx::save_core [ipx::current_core]
+ipx::move_temp_component_back -component [ipx::current_core]
+close_project -delete
+update_ip_catalog -rebuild -repo_path c:/Users/usuario_local/Documents/SE_P3/SE/ip_repo/rgb_1_0
+INFO: [IP_Flow 19-725] Reloaded user IP repository 'c:/Users/usuario_local/Documents/SE_P3/SE/ip_repo/rgb_1_0'
+report_ip_status -name ip_status 
+upgrade_ip [get_ips  design_1_rgb_0_0] -log ip_upgrade.log
+Upgrading 'C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.srcs/sources_1/bd/design_1/design_1.bd'
+INFO: [IP_Flow 19-3422] Upgraded design_1_rgb_0_0 (rgb_v1.0 1.0) from revision 1 to revision 2
+WARNING: [IP_Flow 19-4698] Upgrade has added port 'blue'
+WARNING: [IP_Flow 19-4698] Upgrade has added port 'green'
+WARNING: [IP_Flow 19-4698] Upgrade has added port 'red'
+WARNING: [IP_Flow 19-3298] Detected external port differences while upgrading 'design_1_rgb_0_0'. These changes may impact your design.
+CRITICAL WARNING: [Coretcl 2-1279] The upgrade of 'design_1_rgb_0_0' has identified issues that may require user intervention. Please review the upgrade log 'c:/Users/usuario_local/Documents/SE_P3/SE/p1/ip_upgrade.log', and verify that the upgraded IP is correctly configured.
+Wrote  : <C:\Users\usuario_local\Documents\SE_P3\SE\p1\p1.srcs\sources_1\bd\design_1\design_1.bd> 
+Wrote  : <C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.srcs/sources_1/bd/design_1/ui/bd_1f5defd0.ui> 
+INFO: [Coretcl 2-1525] Wrote upgrade log to 'C:/Users/usuario_local/Documents/SE_P3/SE/p1/ip_upgrade.log'.
+export_ip_user_files -of_objects [get_ips design_1_rgb_0_0] -no_script -sync -force -quiet
+generate_target all [get_files  C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.srcs/sources_1/bd/design_1/design_1.bd]
+WARNING: [filemgmt 56-443] The ECC Algorithm string is empty. Setting the Memory Map to default ECC value to ECC_NONE.
+WARNING: [filemgmt 56-443] The ECC Algorithm string is empty. Setting the Memory Map to default ECC value to ECC_NONE.
+INFO: [xilinx.com:ip:clk_wiz:6.0-1] /clk_wiz_1 clk_wiz propagate
+CRITICAL WARNING: [BD 41-759] The input pins (listed below) are either not connected or do not have a source port, and they don't have a tie-off specified. These pins are tied-off to all 0's to avoid error in Implementation flow.
+Please check your design and connect them as needed: 
+/teclado_0/R
+
+Wrote  : <C:\Users\usuario_local\Documents\SE_P3\SE\p1\p1.srcs\sources_1\bd\design_1\design_1.bd> 
+VHDL Output written to : c:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.gen/sources_1/bd/design_1/synth/design_1.vhd
+VHDL Output written to : c:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.gen/sources_1/bd/design_1/sim/design_1.vhd
+VHDL Output written to : c:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.gen/sources_1/bd/design_1/hdl/design_1_wrapper.vhd
+WARNING: [IP_Flow 19-5160] IP 'design_1_xbar_0' detected simulation language mismatch. Simulation type 'rtl' does not support 'VHDL' outputs (see project's "simulator_language" property), delivering 'Verilog' outputs instead.
+INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_axi_periph/xbar .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block rgb_0 .
+Exporting to file c:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.gen/sources_1/bd/design_1/hw_handoff/design_1.hwh
+Generated Hardware Definition File c:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.gen/sources_1/bd/design_1/synth/design_1.hwdef
+export_ip_user_files -of_objects [get_files C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.srcs/sources_1/bd/design_1/design_1.bd] -no_script -sync -force -quiet
+export_simulation -of_objects [get_files C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.srcs/sources_1/bd/design_1/design_1.bd] -directory C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.ip_user_files/sim_scripts -ip_user_files_dir C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.ip_user_files -ipstatic_source_dir C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.ip_user_files/ipstatic -lib_map_path [list {modelsim=C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.cache/compile_simlib/modelsim} {questa=C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.cache/compile_simlib/questa} {riviera=C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.cache/compile_simlib/riviera} {activehdl=C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+startgroup
+make_bd_pins_external  [get_bd_cells rgb_0]
+make_bd_intf_pins_external  [get_bd_cells rgb_0]
+endgroup
+startgroup
+make_bd_pins_external  [get_bd_pins teclado_0/S]
+endgroup
+startgroup
+make_bd_pins_external  [get_bd_pins teclado_0/R]
+endgroup
+set_property location {-730 -191} [get_bd_ports S_0]
+set_property name R [get_bd_ports R_0]
+set_property name S [get_bd_ports S_0]
+set_property name blue [get_bd_ports blue_0]
+set_property name red [get_bd_ports red_0]
+set_property name green [get_bd_ports green_0]
+file mkdir C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.srcs/constrs_1
+file mkdir C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.srcs/constrs_1/new
+close [ open C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.srcs/constrs_1/new/Basys3_Master.xdc w ]
+add_files -fileset constrs_1 C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.srcs/constrs_1/new/Basys3_Master.xdc
+save_bd_design
+Wrote  : <C:\Users\usuario_local\Documents\SE_P3\SE\p1\p1.srcs\sources_1\bd\design_1\design_1.bd> 
+Wrote  : <C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.srcs/sources_1/bd/design_1/ui/bd_1f5defd0.ui> 
+generate_target all [get_files  C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.srcs/sources_1/bd/design_1/design_1.bd]
+WARNING: [filemgmt 56-443] The ECC Algorithm string is empty. Setting the Memory Map to default ECC value to ECC_NONE.
+WARNING: [filemgmt 56-443] The ECC Algorithm string is empty. Setting the Memory Map to default ECC value to ECC_NONE.
+INFO: [xilinx.com:ip:clk_wiz:6.0-1] /clk_wiz_1 clk_wiz propagate
+Wrote  : <C:\Users\usuario_local\Documents\SE_P3\SE\p1\p1.srcs\sources_1\bd\design_1\design_1.bd> 
+VHDL Output written to : c:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.gen/sources_1/bd/design_1/synth/design_1.vhd
+VHDL Output written to : c:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.gen/sources_1/bd/design_1/sim/design_1.vhd
+VHDL Output written to : c:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.gen/sources_1/bd/design_1/hdl/design_1_wrapper.vhd
+Exporting to file c:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.gen/sources_1/bd/design_1/hw_handoff/design_1.hwh
+Generated Hardware Definition File c:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.gen/sources_1/bd/design_1/synth/design_1.hwdef
+export_ip_user_files -of_objects [get_files C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.srcs/sources_1/bd/design_1/design_1.bd] -no_script -sync -force -quiet
+export_simulation -of_objects [get_files C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.srcs/sources_1/bd/design_1/design_1.bd] -directory C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.ip_user_files/sim_scripts -ip_user_files_dir C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.ip_user_files -ipstatic_source_dir C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.ip_user_files/ipstatic -lib_map_path [list {modelsim=C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.cache/compile_simlib/modelsim} {questa=C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.cache/compile_simlib/questa} {riviera=C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.cache/compile_simlib/riviera} {activehdl=C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+reset_run synth_1
+INFO: [Project 1-1160] Copying file C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.runs/synth_1/design_1_wrapper.dcp to C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.srcs/utils_1/imports/synth_1 and adding it to utils fileset
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+[Tue Nov  4 15:33:10 2025] Launched synth_1...
+Run output will be captured here: C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.runs/synth_1/runme.log
+[Tue Nov  4 15:33:10 2025] Launched impl_1...
+Run output will be captured here: C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.runs/impl_1/runme.log
+launch_runs: Time (s): cpu = 00:00:01 ; elapsed = 00:00:36 . Memory (MB): peak = 4117.602 ; gain = 0.000
+open_bd_design {C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.srcs/sources_1/bd/design_1/design_1.bd}
+reset_run synth_1
+INFO: [Project 1-1161] Replacing file C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.srcs/utils_1/imports/synth_1/design_1_wrapper.dcp with file C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.runs/synth_1/design_1_wrapper.dcp
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+[Tue Nov  4 15:45:18 2025] Launched synth_1...
+Run output will be captured here: C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.runs/synth_1/runme.log
+[Tue Nov  4 15:45:18 2025] Launched impl_1...
+Run output will be captured here: C:/Users/usuario_local/Documents/SE_P3/SE/p1/p1.runs/impl_1/runme.log
+launch_runs: Time (s): cpu = 00:00:01 ; elapsed = 00:00:36 . Memory (MB): peak = 4117.602 ; gain = 0.000
+write_hw_platform -fixed -include_bit -force -file C:/Users/usuario_local/Documents/SE_P3/SE/p1/design_3_0_wrapper.xsa
+INFO: [Project 1-1918] Creating Hardware Platform: C:/Users/usuario_local/Documents/SE_P3/SE/p1/design_3_0_wrapper.xsa ...
+WARNING: [Project 1-645] Board images not set in Hardware Platform.
+INFO: [Project 1-1943] The Hardware Platform can be used for Hardware
+INFO: [Project 1-1941] Successfully created Hardware Platform: C:/Users/usuario_local/Documents/SE_P3/SE/p1/design_3_0_wrapper.xsa
+INFO: [Hsi 55-2053] elapsed time for repository (C:/software/electronica/xilinx/Vivado/2023.1/data/embeddedsw) loading 2 seconds
+exit
+INFO: [Common 17-206] Exiting Vivado at Tue Nov  4 15:54:41 2025...
