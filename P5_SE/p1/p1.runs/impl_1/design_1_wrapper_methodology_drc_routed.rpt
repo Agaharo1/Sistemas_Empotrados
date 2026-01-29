@@ -1,0 +1,183 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2023.1 (win64) Build 3865809 Sun May  7 15:05:29 MDT 2023
+| Date         : Mon Nov 24 00:22:32 2025
+| Host         : Antonio running 64-bit major release  (build 9200)
+| Command      : report_methodology -file design_1_wrapper_methodology_drc_routed.rpt -pb design_1_wrapper_methodology_drc_routed.pb -rpx design_1_wrapper_methodology_drc_routed.rpx
+| Design       : design_1_wrapper
+| Device       : xc7a35tcpg236-1
+| Speed File   : -1
+| Design State : Fully Routed
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Report Methodology
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: design_1
+      Design limits: <entire design considered>
+             Max violations: <unlimited>
+             Violations found: 28
++-----------+------------------+------------------------------------------------------------------+------------+
+| Rule      | Severity         | Description                                                      | Violations |
++-----------+------------------+------------------------------------------------------------------+------------+
+| TIMING-4  | Critical Warning | Invalid primary clock redefinition on a clock tree               | 2          |
+| TIMING-6  | Critical Warning | No common primary clock between related clocks                   | 4          |
+| TIMING-7  | Critical Warning | No common node between related clocks                            | 2          |
+| TIMING-27 | Critical Warning | Invalid primary clock on hierarchical pin                        | 1          |
+| LUTAR-1   | Warning          | LUT drives async reset alert                                     | 1          |
+| TIMING-9  | Warning          | Unknown CDC Logic                                                | 1          |
+| TIMING-16 | Warning          | Large setup violation                                            | 12         |
+| TIMING-18 | Warning          | Missing input or output delay                                    | 3          |
+| TIMING-56 | Warning          | Missing logically or physically excluded clock groups constraint | 2          |
++-----------+------------------+------------------------------------------------------------------+------------+
+
+2. REPORT DETAILS
+-----------------
+TIMING-4#1 Critical Warning
+Invalid primary clock redefinition on a clock tree  
+Invalid clock redefinition on a clock tree. The primary clock design_1_i/vga_0/U0/display_image_inst/clk_ip_core_inst/inst/clk_ip_in is defined downstream of clock clk_out1_design_1_clk_wiz_1_0 and overrides its insertion delay and/or waveform definition
+Related violations: <none>
+
+TIMING-4#2 Critical Warning
+Invalid primary clock redefinition on a clock tree  
+Invalid clock redefinition on a clock tree. The primary clock design_1_i/vga_0/U0/display_image_inst/clk_ip_core_inst/inst/clk_ip_in is defined downstream of clock clk_out1_design_1_clk_wiz_1_0_1 and overrides its insertion delay and/or waveform definition
+Related violations: <none>
+
+TIMING-6#1 Critical Warning
+No common primary clock between related clocks  
+The clocks clk_out1_design_1_clk_wiz_1_0 and clk_ip_out_clk_ip_core_1 are related (timed together) but they have no common primary clock. The design could fail in hardware. To find a timing path between these clocks, run the following command: report_timing -from [get_clocks clk_out1_design_1_clk_wiz_1_0] -to [get_clocks clk_ip_out_clk_ip_core_1]
+Related violations: <none>
+
+TIMING-6#2 Critical Warning
+No common primary clock between related clocks  
+The clocks clk_out1_design_1_clk_wiz_1_0 and clk_out1_design_1_clk_wiz_1_0_1 are related (timed together) but they have no common primary clock. The design could fail in hardware. To find a timing path between these clocks, run the following command: report_timing -from [get_clocks clk_out1_design_1_clk_wiz_1_0] -to [get_clocks clk_out1_design_1_clk_wiz_1_0_1]
+Related violations: <none>
+
+TIMING-6#3 Critical Warning
+No common primary clock between related clocks  
+The clocks clk_out1_design_1_clk_wiz_1_0_1 and clk_ip_out_clk_ip_core_1 are related (timed together) but they have no common primary clock. The design could fail in hardware. To find a timing path between these clocks, run the following command: report_timing -from [get_clocks clk_out1_design_1_clk_wiz_1_0_1] -to [get_clocks clk_ip_out_clk_ip_core_1]
+Related violations: <none>
+
+TIMING-6#4 Critical Warning
+No common primary clock between related clocks  
+The clocks clk_out1_design_1_clk_wiz_1_0_1 and clk_out1_design_1_clk_wiz_1_0 are related (timed together) but they have no common primary clock. The design could fail in hardware. To find a timing path between these clocks, run the following command: report_timing -from [get_clocks clk_out1_design_1_clk_wiz_1_0_1] -to [get_clocks clk_out1_design_1_clk_wiz_1_0]
+Related violations: <none>
+
+TIMING-7#1 Critical Warning
+No common node between related clocks  
+The clocks clk_out1_design_1_clk_wiz_1_0 and clk_ip_out_clk_ip_core_1 are related (timed together) but they have no common node. The design could fail in hardware. To find a timing path between these clocks, run the following command: report_timing -from [get_clocks clk_out1_design_1_clk_wiz_1_0] -to [get_clocks clk_ip_out_clk_ip_core_1]
+Related violations: <none>
+
+TIMING-7#2 Critical Warning
+No common node between related clocks  
+The clocks clk_out1_design_1_clk_wiz_1_0_1 and clk_ip_out_clk_ip_core_1 are related (timed together) but they have no common node. The design could fail in hardware. To find a timing path between these clocks, run the following command: report_timing -from [get_clocks clk_out1_design_1_clk_wiz_1_0_1] -to [get_clocks clk_ip_out_clk_ip_core_1]
+Related violations: <none>
+
+TIMING-27#1 Critical Warning
+Invalid primary clock on hierarchical pin  
+A primary clock design_1_i/vga_0/U0/display_image_inst/clk_ip_core_inst/inst/clk_ip_in is created on an inappropriate internal pin design_1_i/vga_0/U0/display_image_inst/clk_ip_core_inst/inst/clk_ip_in. It is not recommended to create a primary clock on a hierarchical pin when its driver pin has a fanout connected to multiple clock pins
+Related violations: <none>
+
+LUTAR-1#1 Warning
+LUT drives async reset alert  
+LUT cell design_1_i/mdm_1/U0/MDM_Core_I1/JTAG_CONTROL_I/sel_n_i_2, with 2 or more inputs, drives asynchronous preset/clear pin(s) design_1_i/mdm_1/U0/MDM_Core_I1/JTAG_CONTROL_I/sel_n_reg/PRE. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+Related violations: <none>
+
+TIMING-9#1 Warning
+Unknown CDC Logic  
+One or more asynchronous Clock Domain Crossing has been detected between 2 clock domains through a set_false_path or a set_clock_groups or set_max_delay -datapath_only constraint but no double-registers logic synchronizer has been found on the side of the capture clock. It is recommended to run report_cdc for a complete and detailed CDC coverage. Please consider using XPM_CDC to avoid Critical severities
+Related violations: <none>
+
+TIMING-16#1 Warning
+Large setup violation  
+There is a large setup violation of -2.719 ns between design_1_i/vga_0/U0/AXI_Stream_FIFO_inst/num_elem_reg[0]/C (clocked by clk_out1_design_1_clk_wiz_1_0) and design_1_i/vga_0/U0/display_image_inst/image_inst/use_image/RAM_reg_0_63_9_11/RAMA/WE (clocked by clk_ip_out_clk_ip_core_1). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#2 Warning
+Large setup violation  
+There is a large setup violation of -2.719 ns between design_1_i/vga_0/U0/AXI_Stream_FIFO_inst/num_elem_reg[0]/C (clocked by clk_out1_design_1_clk_wiz_1_0) and design_1_i/vga_0/U0/display_image_inst/image_inst/use_image/RAM_reg_0_63_9_11/RAMB/WE (clocked by clk_ip_out_clk_ip_core_1). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#3 Warning
+Large setup violation  
+There is a large setup violation of -2.719 ns between design_1_i/vga_0/U0/AXI_Stream_FIFO_inst/num_elem_reg[0]/C (clocked by clk_out1_design_1_clk_wiz_1_0) and design_1_i/vga_0/U0/display_image_inst/image_inst/use_image/RAM_reg_0_63_9_11/RAMC/WE (clocked by clk_ip_out_clk_ip_core_1). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#4 Warning
+Large setup violation  
+There is a large setup violation of -2.719 ns between design_1_i/vga_0/U0/AXI_Stream_FIFO_inst/num_elem_reg[0]/C (clocked by clk_out1_design_1_clk_wiz_1_0) and design_1_i/vga_0/U0/display_image_inst/image_inst/use_image/RAM_reg_0_63_9_11/RAMD/WE (clocked by clk_ip_out_clk_ip_core_1). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#5 Warning
+Large setup violation  
+There is a large setup violation of -2.808 ns between design_1_i/vga_0/U0/AXI_Stream_FIFO_inst/num_elem_reg[0]/C (clocked by clk_out1_design_1_clk_wiz_1_0) and design_1_i/vga_0/U0/display_image_inst/image_inst/use_image/RAM_reg_0_63_6_8/RAMA/WE (clocked by clk_ip_out_clk_ip_core_1). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#6 Warning
+Large setup violation  
+There is a large setup violation of -2.808 ns between design_1_i/vga_0/U0/AXI_Stream_FIFO_inst/num_elem_reg[0]/C (clocked by clk_out1_design_1_clk_wiz_1_0) and design_1_i/vga_0/U0/display_image_inst/image_inst/use_image/RAM_reg_0_63_6_8/RAMB/WE (clocked by clk_ip_out_clk_ip_core_1). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#7 Warning
+Large setup violation  
+There is a large setup violation of -2.808 ns between design_1_i/vga_0/U0/AXI_Stream_FIFO_inst/num_elem_reg[0]/C (clocked by clk_out1_design_1_clk_wiz_1_0) and design_1_i/vga_0/U0/display_image_inst/image_inst/use_image/RAM_reg_0_63_6_8/RAMC/WE (clocked by clk_ip_out_clk_ip_core_1). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#8 Warning
+Large setup violation  
+There is a large setup violation of -2.808 ns between design_1_i/vga_0/U0/AXI_Stream_FIFO_inst/num_elem_reg[0]/C (clocked by clk_out1_design_1_clk_wiz_1_0) and design_1_i/vga_0/U0/display_image_inst/image_inst/use_image/RAM_reg_0_63_6_8/RAMD/WE (clocked by clk_ip_out_clk_ip_core_1). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#9 Warning
+Large setup violation  
+There is a large setup violation of -2.829 ns between design_1_i/vga_0/U0/AXI_Stream_FIFO_inst/num_elem_reg[0]/C (clocked by clk_out1_design_1_clk_wiz_1_0) and design_1_i/vga_0/U0/display_image_inst/image_inst/use_image/RAM_reg_0_63_0_2/RAMA/WE (clocked by clk_ip_out_clk_ip_core_1). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#10 Warning
+Large setup violation  
+There is a large setup violation of -2.829 ns between design_1_i/vga_0/U0/AXI_Stream_FIFO_inst/num_elem_reg[0]/C (clocked by clk_out1_design_1_clk_wiz_1_0) and design_1_i/vga_0/U0/display_image_inst/image_inst/use_image/RAM_reg_0_63_0_2/RAMB/WE (clocked by clk_ip_out_clk_ip_core_1). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#11 Warning
+Large setup violation  
+There is a large setup violation of -2.829 ns between design_1_i/vga_0/U0/AXI_Stream_FIFO_inst/num_elem_reg[0]/C (clocked by clk_out1_design_1_clk_wiz_1_0) and design_1_i/vga_0/U0/display_image_inst/image_inst/use_image/RAM_reg_0_63_0_2/RAMC/WE (clocked by clk_ip_out_clk_ip_core_1). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#12 Warning
+Large setup violation  
+There is a large setup violation of -2.829 ns between design_1_i/vga_0/U0/AXI_Stream_FIFO_inst/num_elem_reg[0]/C (clocked by clk_out1_design_1_clk_wiz_1_0) and design_1_i/vga_0/U0/display_image_inst/image_inst/use_image/RAM_reg_0_63_0_2/RAMD/WE (clocked by clk_ip_out_clk_ip_core_1). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-18#1 Warning
+Missing input or output delay  
+An input delay is missing on reset relative to the rising and/or falling clock edge(s) of sys_clk_pin, sys_clock.
+Related violations: <none>
+
+TIMING-18#2 Warning
+Missing input or output delay  
+An input delay is missing on usb_uart_rxd relative to the rising and/or falling clock edge(s) of sys_clk_pin, sys_clock.
+Related violations: <none>
+
+TIMING-18#3 Warning
+Missing input or output delay  
+An output delay is missing on usb_uart_txd relative to the rising and/or falling clock edge(s) of sys_clk_pin, sys_clock.
+Related violations: <none>
+
+TIMING-56#1 Warning
+Missing logically or physically excluded clock groups constraint  
+Multiple clocks are user generated or auto-derived on the source pin design_1_i/clk_wiz_1/inst/mmcm_adv_inst/CLKFBOUT but are not logically or physically exclusive with respect to one another. To have the static timing analysis match the behavior in hardware, there cannot be multiple clocks generated on the same pin and when such situation occurs, the clocks should be defined as physically or logically exclusive. The list of clocks generated on the source pin is: clkfbout_design_1_clk_wiz_1_0, clkfbout_design_1_clk_wiz_1_0_1
+Related violations: <none>
+
+TIMING-56#2 Warning
+Missing logically or physically excluded clock groups constraint  
+Multiple clocks are user generated or auto-derived on the source pin design_1_i/clk_wiz_1/inst/mmcm_adv_inst/CLKOUT0 but are not logically or physically exclusive with respect to one another. To have the static timing analysis match the behavior in hardware, there cannot be multiple clocks generated on the same pin and when such situation occurs, the clocks should be defined as physically or logically exclusive. The list of clocks generated on the source pin is: clk_out1_design_1_clk_wiz_1_0, clk_out1_design_1_clk_wiz_1_0_1
+Related violations: <none>
+
+

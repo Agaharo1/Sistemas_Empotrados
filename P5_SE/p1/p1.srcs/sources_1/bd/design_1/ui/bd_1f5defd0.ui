@@ -1,0 +1,53 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"1.45612",
+   "Default View_TopLeft":"674,-584",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.5.8 2022-09-21 7111 VDI=41 GEI=38 GUI=JA:10.0 threadsafe
+#  -string -flagsOSRD
+preplace port usb_uart -pg 1 -lvl 6 -x 1790 -y -200 -defaultsOSRD
+preplace port port-id_sys_clock -pg 1 -lvl 0 -x -70 -y -120 -defaultsOSRD
+preplace port port-id_reset -pg 1 -lvl 0 -x -70 -y 60 -defaultsOSRD
+preplace port port-id_hsyncb -pg 1 -lvl 6 -x 1790 -y -370 -defaultsOSRD
+preplace port port-id_vsyncb -pg 1 -lvl 6 -x 1790 -y -350 -defaultsOSRD
+preplace portBus blue -pg 1 -lvl 6 -x 1790 -y -290 -defaultsOSRD
+preplace portBus green -pg 1 -lvl 6 -x 1790 -y -310 -defaultsOSRD
+preplace portBus red -pg 1 -lvl 6 -x 1790 -y -330 -defaultsOSRD
+preplace inst microblaze_0 -pg 1 -lvl 3 -x 790 -y -10 -defaultsOSRD
+preplace inst microblaze_0_local_memory -pg 1 -lvl 4 -x 1260 -y 130 -defaultsOSRD
+preplace inst mdm_1 -pg 1 -lvl 3 -x 790 -y 280 -defaultsOSRD
+preplace inst microblaze_0_axi_periph -pg 1 -lvl 5 -x 1620 -y -50 -defaultsOSRD
+preplace inst axi_uartlite_0 -pg 1 -lvl 2 -x 400 -y -60 -defaultsOSRD
+preplace inst clk_wiz_1 -pg 1 -lvl 3 -x 790 -y 130 -defaultsOSRD
+preplace inst rst_clk_wiz_1_100M -pg 1 -lvl 4 -x 1260 -y -40 -defaultsOSRD
+preplace inst vga_0 -pg 1 -lvl 1 -x 110 -y -320 -defaultsOSRD
+preplace netloc clk_wiz_1_locked 1 3 1 1030 0n
+preplace netloc mdm_1_debug_sys_rst 1 3 1 1080 -20n
+preplace netloc microblaze_0_Clk 1 0 5 -50 -150 260 -150 530 -110 1040 -150 1460
+preplace netloc reset_1 1 0 4 NJ 60 N 60 540 -100 1070
+preplace netloc rst_clk_wiz_1_100M_bus_struct_reset 1 3 2 1090 -160 1440J
+preplace netloc rst_clk_wiz_1_100M_mb_reset 1 2 3 520 210 NJ 210 1430
+preplace netloc rst_clk_wiz_1_100M_peripheral_aresetn 1 0 5 -40 -170 270 -170 NJ -170 NJ -170 1470
+preplace netloc sys_clock_1 1 0 3 N -120 280 -140 510
+preplace netloc vga_0_blue 1 1 5 NJ -290 NJ -290 NJ -290 NJ -290 NJ
+preplace netloc vga_0_green 1 1 5 NJ -310 NJ -310 NJ -310 NJ -310 NJ
+preplace netloc vga_0_hsyncb 1 1 5 NJ -370 NJ -370 NJ -370 NJ -370 NJ
+preplace netloc vga_0_red 1 1 5 NJ -330 NJ -330 NJ -330 NJ -330 NJ
+preplace netloc vga_0_vsyncb 1 1 5 NJ -350 NJ -350 NJ -350 NJ -350 NJ
+preplace netloc axi_uartlite_0_UART 1 2 4 520J -200 NJ -200 NJ -200 NJ
+preplace netloc microblaze_0_M_AXI_DP 1 3 2 1060J -140 1450
+preplace netloc microblaze_0_axi_periph_M01_AXI 1 1 5 290 -190 NJ -190 NJ -190 NJ -190 1770
+preplace netloc microblaze_0_debug 1 2 2 550 200 1030J
+preplace netloc microblaze_0_dlmb_1 1 3 1 1070 -30n
+preplace netloc microblaze_0_ilmb_1 1 3 1 1050 -10n
+preplace netloc microblaze_0_axi_periph_M00_AXI 1 5 1 N -60
+levelinfo -pg 1 -70 110 400 790 1260 1620 1790
+pagesize -pg 1 -db -bbox -sgen -270 -430 1960 380
+"
+}
+{
+   "da_axi4_cnt":"3",
+   "da_board_cnt":"3",
+   "da_clkrst_cnt":"1",
+   "da_mb_cnt":"1"
+}

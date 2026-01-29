@@ -1,0 +1,16 @@
++===============================+===============================+=======================================================================================+
+| Launch Setup Clock            | Launch Hold Clock             | Pin                                                                                   |
++===============================+===============================+=======================================================================================+
+| clk_out1_design_1_clk_wiz_1_0 | clk_out1_design_1_clk_wiz_1_0 | design_1_i/vga_0/U0/display_image_inst/image_inst/use_image/RAM_reg_0_63_9_11/RAMD/WE |
+| clk_out1_design_1_clk_wiz_1_0 | clk_out1_design_1_clk_wiz_1_0 | design_1_i/vga_0/U0/display_image_inst/image_inst/use_image/RAM_reg_0_63_9_11/RAMA/WE |
+| clk_out1_design_1_clk_wiz_1_0 | clk_out1_design_1_clk_wiz_1_0 | design_1_i/vga_0/U0/display_image_inst/image_inst/use_image/RAM_reg_0_63_9_11/RAMC/WE |
+| clk_out1_design_1_clk_wiz_1_0 | clk_out1_design_1_clk_wiz_1_0 | design_1_i/vga_0/U0/display_image_inst/image_inst/use_image/RAM_reg_0_63_9_11/RAMB/WE |
+| clk_out1_design_1_clk_wiz_1_0 | clk_out1_design_1_clk_wiz_1_0 | design_1_i/vga_0/U0/display_image_inst/image_inst/use_image/RAM_reg_0_63_0_2/RAMA/WE  |
+| clk_out1_design_1_clk_wiz_1_0 | clk_out1_design_1_clk_wiz_1_0 | design_1_i/vga_0/U0/display_image_inst/image_inst/use_image/RAM_reg_0_63_0_2/RAMB/WE  |
+| clk_out1_design_1_clk_wiz_1_0 | clk_out1_design_1_clk_wiz_1_0 | design_1_i/vga_0/U0/display_image_inst/image_inst/use_image/RAM_reg_0_63_0_2/RAMC/WE  |
+| clk_out1_design_1_clk_wiz_1_0 | clk_out1_design_1_clk_wiz_1_0 | design_1_i/vga_0/U0/display_image_inst/image_inst/use_image/RAM_reg_0_63_0_2/RAMD/WE  |
+| clk_out1_design_1_clk_wiz_1_0 | clk_out1_design_1_clk_wiz_1_0 | design_1_i/vga_0/U0/display_image_inst/image_inst/use_image/RAM_reg_0_63_6_8/RAMC/WE  |
+| clk_out1_design_1_clk_wiz_1_0 | clk_out1_design_1_clk_wiz_1_0 | design_1_i/vga_0/U0/display_image_inst/image_inst/use_image/RAM_reg_0_63_6_8/RAMB/WE  |
+| clk_out1_design_1_clk_wiz_1_0 | clk_out1_design_1_clk_wiz_1_0 | design_1_i/vga_0/U0/display_image_inst/image_inst/use_image/RAM_reg_0_63_6_8/RAMD/WE  |
+| clk_out1_design_1_clk_wiz_1_0 | clk_out1_design_1_clk_wiz_1_0 | design_1_i/vga_0/U0/display_image_inst/image_inst/use_image/RAM_reg_0_63_6_8/RAMA/WE  |
++-------------------------------+-------------------------------+---------------------------------------------------------------------------------------+
